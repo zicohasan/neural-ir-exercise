@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+.env
+.venv
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Generated assignment outputs
+data/*.qrels
+data/fira_aggregated.qrels
+
+# OS files
+.DS_Store
+Thumbs.db

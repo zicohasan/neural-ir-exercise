@@ -1,0 +1,13 @@
+neural-ir-exercise/
+├── data/
+│   ├── fira_raw_judgements.tsv
+│   └── ...
+├── src/
+│   ├── judgement_aggregation.py
+│   ├── bert_cross_encoder.py
+│   └── extractive_qa.py
+├── notebooks/
+│   └── Neural_IR_Exercise.ipynb
+├── requirements.txt
+├── report.pdf
+└── README.md
